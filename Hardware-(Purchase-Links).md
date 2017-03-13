@@ -47,3 +47,4 @@ This is a list of the hardware used in this project and links (affiliated) to wh
 
 ### Heating and Air Conditioning
 * Ecobee3 Thermostat with Sensor (Wi-Fi, 2nd Gen) - http://amzn.to/2lRNzu7
+* Honeywell HZ432K Truezone (4 Zones Expandable) - http://amzn.to/2nkk94L
